@@ -41,8 +41,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v5
         with:
           path: dist
+          name: github-pages-${{ github.run_attempt }} # inna nazwa przy ponowieniu
       - id: deploy
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
       # Kopia zapasowa danych. Wpis raz w miesiącu sprawia też, że GitHub nie wyłączy
       # harmonogramu po 60 dniach bez zmian w repozytorium.
       - name: Zapisz kopię danych
