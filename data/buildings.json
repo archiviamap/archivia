@@ -1,0 +1,5297 @@
+{
+ "buildings": [
+  {
+   "id": "allhuset",
+   "name": "Allhuset",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Ralph Erskine"
+   ],
+   "time": "1981",
+   "year": 1981,
+   "city": "Stockholm",
+   "lat": 59.363421,
+   "lng": 18.056945,
+   "photos": [],
+   "address": "Universitetsvägen 7",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "aram-khachaturian-museum",
+   "name": "Aram Khachaturian Museum",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Edvard Altunyan"
+   ],
+   "time": "1978",
+   "year": 1978,
+   "city": "Yerevan",
+   "lat": 40.190266,
+   "lng": 44.513348,
+   "photos": [],
+   "address": "3 Zarobyan St",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "atelier-bardill",
+   "name": "Atelier Bardill",
+   "types": [
+    "studio"
+   ],
+   "architects": [
+    "Valerio Olgiati"
+   ],
+   "time": "2007",
+   "year": 2007,
+   "city": "Scharans",
+   "lat": 46.716558,
+   "lng": 9.459758,
+   "photos": [
+    {
+     "full": "photos/attApjROniRHbTdr9-full.jpg",
+     "thumb": "photos/attApjROniRHbTdr9-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Sumvitg 38",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "atelier-frida-kahlo-diego-rivera",
+   "name": "Atelier Frida Kahlo Diego Rivera",
+   "types": [
+    "residential",
+    "studio"
+   ],
+   "architects": [
+    "Juan O’Gorman"
+   ],
+   "time": "1931 – 1932",
+   "year": 1932,
+   "city": "Mexico City",
+   "lat": 19.349638,
+   "lng": -99.197368,
+   "photos": [
+    {
+     "full": "photos/attctWf8ZaUujyNbj-full.jpg",
+     "thumb": "photos/attctWf8ZaUujyNbj-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "San Ángel Inn, Álvaro Obregón,",
+   "country": "Mexico",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "atelier-wuhrstrasse",
+   "name": "Atelier Wuhrstrasse",
+   "types": [
+    "residential",
+    "studio"
+   ],
+   "architects": [
+    "Ernst Gisel"
+   ],
+   "time": "1953-1954",
+   "year": 1954,
+   "city": "Zurich",
+   "lat": 47.366759,
+   "lng": 8.52197,
+   "photos": [
+    {
+     "full": "photos/attYrx8CxrcKrFc1E-full.jpg",
+     "thumb": "photos/attYrx8CxrcKrFc1E-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Wuhrstrasse 8",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "aula-magna",
+   "name": "Aula Magna",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Ralph Erskine"
+   ],
+   "time": "1998",
+   "year": 1998,
+   "city": "Stockholm",
+   "lat": 59.363864,
+   "lng": 18.056277,
+   "photos": [],
+   "address": "Frescativägen 6",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "autosilo-balestra",
+   "name": "Autosilo Balestra",
+   "types": [
+    "parking"
+   ],
+   "architects": [
+    "Carlo Cesarini"
+   ],
+   "time": "1978",
+   "year": 1978,
+   "city": "Lugano",
+   "lat": 46.007568,
+   "lng": 8.953912,
+   "photos": [
+    {
+     "full": "photos/attXakwzWq59Fzee7-full.jpg",
+     "thumb": "photos/attXakwzWq59Fzee7-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Via G.B. Pioda 9",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "badi-tiefenbrunnen",
+   "name": "Badi Tiefenbrunnen",
+   "types": [
+    "outdoor",
+    "sport"
+   ],
+   "architects": [
+    "Josef Schütz",
+    "Otto Dürr",
+    "Willy Roost"
+   ],
+   "time": "1955",
+   "year": 1955,
+   "city": "Zurich",
+   "lat": 47.352269,
+   "lng": 8.555954,
+   "photos": [
+    {
+     "full": "photos/attKf37MhZqXCXiKQ-full.jpg",
+     "thumb": "photos/attKf37MhZqXCXiKQ-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Bellerivestrasse 200",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "baumschlager-eberle-2226",
+   "name": "Baumschlager Eberle 2226",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Baumschlager Eberle"
+   ],
+   "time": "2013",
+   "year": 2013,
+   "city": "Lustenau",
+   "lat": 47.419483,
+   "lng": 9.670423,
+   "photos": [
+    {
+     "full": "photos/attnIru3VkzUECqS4-full.jpg",
+     "thumb": "photos/attnIru3VkzUECqS4-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Millennium Park 20",
+   "country": "Austria",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "berwald-hall",
+   "name": "Berwald Hall",
+   "types": [
+    "public"
+   ],
+   "architects": [
+    "Erik Ahnborg",
+    "Sune Lindström"
+   ],
+   "time": "1976-1979",
+   "year": 1979,
+   "city": "Stockholm",
+   "lat": 59.333274,
+   "lng": 18.100589,
+   "photos": [],
+   "address": "Dag Hammarskjölds väg 3",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "biblioteca-vasconcelos",
+   "name": "Biblioteca Vasconcelos",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Alberto Kalach"
+   ],
+   "time": "2007",
+   "year": 2007,
+   "city": "Mexico City",
+   "lat": 19.446849,
+   "lng": -99.151881,
+   "photos": [],
+   "address": "Aldama 187",
+   "country": "Mexico",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "botanical-garden",
+   "name": "Botanical Garden",
+   "types": [
+    "outdoor"
+   ],
+   "architects": [
+    "Suren Shakhsuvaryan"
+   ],
+   "time": "1979",
+   "year": 1979,
+   "city": "Yerevan",
+   "lat": 40.210762,
+   "lng": 44.557121,
+   "photos": [],
+   "address": "1 Acharyan St",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "cafesjian-center-for-the-arts",
+   "name": "Cafesjian Center For The Arts",
+   "types": [],
+   "architects": [
+    "Jim Torosyan",
+    "Aslan Mkhitaryan",
+    "Sargis Gurzadyan"
+   ],
+   "time": "1971-1980",
+   "year": 1980,
+   "city": "Yerevan",
+   "lat": 40.803789,
+   "lng": 43.843277,
+   "photos": [
+    {
+     "full": "photos/attPFuc8ge8IyG9PO-full.jpg",
+     "thumb": "photos/attPFuc8ge8IyG9PO-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "10 Tamanyan St",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "calouste-gulbenkian-museum",
+   "name": "Calouste Gulbenkian Museum",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Alberto J. Pessoa",
+    "Pedro Cid and Ruy Jervis d'Athouguia"
+   ],
+   "time": "1969",
+   "year": 1969,
+   "city": "Lisbon",
+   "lat": 38.73729,
+   "lng": -9.154801,
+   "photos": [],
+   "address": "Av. de Berna 45A",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "cantonal-library-lugano",
+   "name": "Cantonal Library Lugano",
+   "types": [
+    "culture",
+    "library"
+   ],
+   "architects": [
+    "Carlo Tami",
+    "Rino Tami"
+   ],
+   "time": "1937-1940",
+   "year": 1940,
+   "city": "Lugano",
+   "lat": 46.004207,
+   "lng": 8.959585,
+   "photos": [
+    {
+     "full": "photos/attdf0c754lQRBVxP-full.jpg",
+     "thumb": "photos/attdf0c754lQRBVxP-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Viale Carlo Cattaneo 6",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "carl-eldhs-ateliermuseum",
+   "name": "Carl Eldhs Ateliermuseum",
+   "types": [
+    "culture",
+    "studio"
+   ],
+   "architects": [
+    "Ragnar Östberg"
+   ],
+   "time": "1919",
+   "year": 1919,
+   "city": "Stockholm",
+   "lat": 59.352924,
+   "lng": 18.051675,
+   "photos": [
+    {
+     "full": "photos/attztbnmhKcObgUA2-full.jpg",
+     "thumb": "photos/attztbnmhKcObgUA2-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Lögebodavägen 10",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "casa-aurora",
+   "name": "Casa Aurora",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Livio Vacchini"
+   ],
+   "time": "1995",
+   "year": 1995,
+   "city": "Lugano",
+   "lat": 46.00583,
+   "lng": 8.948617,
+   "photos": [
+    {
+     "full": "photos/attVv8dT0BfSzzbL5-full.jpg",
+     "thumb": "photos/attVv8dT0BfSzzbL5-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Via Antonio Galli 2",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "casa-de-cha-da-boa-nova",
+   "name": "Casa de Chá da Boa Nova",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Alvaro Siza Vieira"
+   ],
+   "time": "1958-1963",
+   "year": 1963,
+   "city": "Leça da Palmeira",
+   "lat": 41.202999,
+   "lng": -8.715109,
+   "photos": [
+    {
+     "full": "photos/atty4R4FgiAwXkV4b-full.jpg",
+     "thumb": "photos/atty4R4FgiAwXkV4b-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Av. Liberdade 1681",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "casa-gilardi",
+   "name": "Casa Gilardi",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Luis Barragan"
+   ],
+   "time": "1976",
+   "year": 1976,
+   "city": "Mexico City",
+   "lat": 19.414237,
+   "lng": -99.186236,
+   "photos": [
+    {
+     "full": "photos/attVdOhZUuuYCctRZ-full.jpg",
+     "thumb": "photos/attVdOhZUuuYCctRZ-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/attVySG9S99NBmuql-full.jpg",
+     "thumb": "photos/attVySG9S99NBmuql-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Calle Gral. Antonio León 82, San Miguel Chapultepec I Secc, Miguel Hidalgo,",
+   "country": "Mexico",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "castellana-81",
+   "name": "Castellana 81",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "F.J. Sáenz de Oiza"
+   ],
+   "time": "1978-1981",
+   "year": 1981,
+   "city": "Madrid",
+   "lat": 40.447605,
+   "lng": -3.691833,
+   "photos": [
+    {
+     "full": "photos/att2MBPaW8srlpWS8-full.jpg",
+     "thumb": "photos/att2MBPaW8srlpWS8-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/attqVbM2Wp5ObI6eG-full.jpg",
+     "thumb": "photos/attqVbM2Wp5ObI6eG-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Castellana 81",
+   "country": "Spain",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "central",
+   "name": "Central",
+   "types": [
+    "commercial"
+   ],
+   "architects": [
+    "Ewa Krasińska",
+    "Maciej Krasiński",
+    "Maciej Gintowt"
+   ],
+   "time": "1959–1972",
+   "year": 1972,
+   "city": "Łódź",
+   "lat": 51.758497,
+   "lng": 19.458298,
+   "photos": [],
+   "address": "Piotrkowska 165/169",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "chamber-of-architects-lodz",
+   "name": "Chamber of Architects Łódź",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "ŁOIA"
+   ],
+   "time": "1953, 2015 (renovation)",
+   "year": 1953,
+   "city": "Łódź",
+   "lat": 51.779494,
+   "lng": 19.45808,
+   "photos": [],
+   "address": "Północna 12",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "chapel-of-the-resurrection",
+   "name": "Chapel of the Resurrection",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Sigurd Lewerentz"
+   ],
+   "time": "1925",
+   "year": 1925,
+   "city": "Enskede, Stockholm",
+   "lat": 59.269204,
+   "lng": 18.101506,
+   "photos": [],
+   "address": "Sockenvägen 492",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "chapelle-notre-dame-du-haut",
+   "name": "Chapelle Notre-Dame-du-Haut",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Le Corbusier"
+   ],
+   "time": "1954",
+   "year": 1954,
+   "city": "Ronchamp",
+   "lat": 47.704501,
+   "lng": 6.62055,
+   "photos": [
+    {
+     "full": "photos/attx2C2rBAVb9gk2I-full.jpg",
+     "thumb": "photos/attx2C2rBAVb9gk2I-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Rue de la Chapelle 13",
+   "country": "France",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "confluence-hdem",
+   "name": "Confluence HdeM",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Herzog de Meuron"
+   ],
+   "time": "2008",
+   "year": 2008,
+   "city": "Lyon",
+   "lat": 45.741665,
+   "lng": 4.821229,
+   "photos": [
+    {
+     "full": "photos/attZub5MKNRXTiFZp-full.jpg",
+     "thumb": "photos/attZub5MKNRXTiFZp-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "62 Rue Smith",
+   "country": "France",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "convento-di-monte-carasso-delle-agostiniane",
+   "name": "Convento di Monte Carasso delle Agostiniane",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Luigi Snozzi"
+   ],
+   "time": "1977",
+   "year": 1977,
+   "city": "Monte Carasso",
+   "lat": 46.18744,
+   "lng": 8.997038,
+   "photos": [
+    {
+     "full": "photos/attXJgp6qroxhTt8j-full.jpg",
+     "thumb": "photos/attXJgp6qroxhTt8j-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Monte Carasso",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "cosmic-ray-pavilion",
+   "name": "Cosmic Ray Pavilion",
+   "types": [
+    "outdoor"
+   ],
+   "architects": [
+    "Jorge Gonzáles Reyna"
+   ],
+   "time": "1951",
+   "year": 1951,
+   "city": "Mexico City",
+   "lat": 19.333953,
+   "lng": -99.181209,
+   "photos": [
+    {
+     "full": "photos/attPPA5t71V5dyRut-full.jpg",
+     "thumb": "photos/attPPA5t71V5dyRut-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "University City, Coyoacán",
+   "country": "Mexico",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "cretto-di-burri",
+   "name": "Cretto di Burri",
+   "types": [
+    "sculpture"
+   ],
+   "architects": [
+    "Alberto Burri"
+   ],
+   "time": "2015",
+   "year": 2015,
+   "city": "Gibellina",
+   "lat": 37.787668,
+   "lng": 12.971486,
+   "photos": [
+    {
+     "full": "photos/attdz3vXOfbRfALyW-full.jpg",
+     "thumb": "photos/attdz3vXOfbRfALyW-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Gibellina",
+   "country": "Italy",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "de-krook-city-library",
+   "name": "De Krook City Library",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "RCR Arquitectes"
+   ],
+   "time": "2017",
+   "year": 2017,
+   "city": "Ghent",
+   "lat": 51.049086,
+   "lng": 3.72885,
+   "photos": [
+    {
+     "full": "photos/attCQRhWvaZenljFN-full.jpg",
+     "thumb": "photos/attCQRhWvaZenljFN-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Miriam Makebaplein 1",
+   "country": "Belgium",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "department-of-mathematics-building-castelnuovo",
+   "name": "Department of Mathematics - Building \"Castelnuovo\"",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Gio Ponti"
+   ],
+   "time": "1932-1935",
+   "year": 1935,
+   "city": "Rome",
+   "lat": 41.901462,
+   "lng": 12.515295,
+   "photos": [
+    {
+     "full": "photos/attJV6mQ1XkYduJnm-full.jpg",
+     "thumb": "photos/attJV6mQ1XkYduJnm-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Piazzale Aldo Moro 5",
+   "country": "Italy",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "district-court",
+   "name": "District Court",
+   "types": [
+    "administration"
+   ],
+   "architects": [
+    "Józef Kaban"
+   ],
+   "time": "1927-1930",
+   "year": 1930,
+   "city": "Łódź",
+   "lat": 51.772598,
+   "lng": 19.470996,
+   "photos": [
+    {
+     "full": "photos/attLyg14IPXZukD61-full.jpg",
+     "thumb": "photos/attLyg14IPXZukD61-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Dąbrowskiego 5",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "ec1-centre-for-science-and-technology",
+   "name": "EC1 - Centre for Science and Technology",
+   "types": [
+    "culture",
+    "education"
+   ],
+   "architects": [
+    "Siemens&Halske (power plant)",
+    "Rafał Mysiak, Zbigniew Bińczyk, Mirosław Wiśniewski (museum)"
+   ],
+   "time": "1907 (power plant), 2016-2018 (museum)",
+   "year": 1907,
+   "city": "Łódź",
+   "lat": 51.767478,
+   "lng": 19.468603,
+   "photos": [],
+   "address": "Targowa 1/3",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "edificio-princesa",
+   "name": "Edificio Princesa",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Fernando Higueras Diaz",
+    "Antonio Miro Valverde"
+   ],
+   "time": "1975",
+   "year": 1975,
+   "city": "Madrid",
+   "lat": 40.428951,
+   "lng": -3.707697,
+   "photos": [
+    {
+     "full": "photos/attCVVacOvrIoVYMI-full.jpg",
+     "thumb": "photos/attCVVacOvrIoVYMI-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Calle del Acuerdo 34",
+   "country": "Spain",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "edo-tokyo-museum",
+   "name": "Edo-Tokyo Museum",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Kiyonori Kikutake"
+   ],
+   "time": "1993",
+   "year": 1993,
+   "city": "Tokyo",
+   "lat": 35.696445,
+   "lng": 139.796078,
+   "photos": [
+    {
+     "full": "photos/attePgY0zHP6Ena2n-full.jpg",
+     "thumb": "photos/attePgY0zHP6Ena2n-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "1 Chome-4-1 Yokoami",
+   "country": "Japan",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "edp-headquarters",
+   "name": "EDP Headquarters",
+   "types": [
+    "office",
+    "outdoor"
+   ],
+   "architects": [
+    "Manuel Aires Mateus"
+   ],
+   "time": "2015",
+   "year": 2015,
+   "city": "Lisbon",
+   "lat": 38.706943,
+   "lng": -9.149119,
+   "photos": [
+    {
+     "full": "photos/attXYQRadsc261V3l-full.jpg",
+     "thumb": "photos/attXYQRadsc261V3l-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Av. 24 de Julho 12",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "embassy-of-france",
+   "name": "Embassy of France",
+   "types": [
+    "administration"
+   ],
+   "architects": [
+    "Jean Prouve",
+    "Bernhard Zehrfuss"
+   ],
+   "time": "1971",
+   "year": 1971,
+   "city": "Warsaw",
+   "lat": 52.22335,
+   "lng": 21.02747,
+   "photos": [],
+   "address": "Piękna 1",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "eth-cla",
+   "name": "ETH CLA",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Fosco Fosco-Oppenheim Vogt"
+   ],
+   "time": "1990-1994, 1998",
+   "year": 1994,
+   "city": "Zurich",
+   "lat": 47.377336,
+   "lng": 8.546956,
+   "photos": [
+    {
+     "full": "photos/att5wEqcn30BALvlV-full.jpg",
+     "thumb": "photos/att5wEqcn30BALvlV-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Tannenstrasse 3",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "eth-main-building",
+   "name": "ETH Main Building",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Gustav Gull"
+   ],
+   "time": "1914-1925",
+   "year": 1925,
+   "city": "Zurich",
+   "lat": 47.376426,
+   "lng": 8.547671,
+   "photos": [],
+   "address": "Rämistrasse 101",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "eth-main-building-extension",
+   "name": "ETH Main Building Extension",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Charles-Edouard Geisendorf"
+   ],
+   "time": "1966-1971",
+   "year": 1971,
+   "city": "Zurich",
+   "lat": 47.376426,
+   "lng": 8.547671,
+   "photos": [],
+   "address": "Rämistrasse 101",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "eth-studio-gisel",
+   "name": "ETH Studio Gisel",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Ernst Gisel"
+   ],
+   "time": "1970-1973",
+   "year": 1973,
+   "city": "Zurich",
+   "lat": 47.362944,
+   "lng": 8.564485,
+   "photos": [
+    {
+     "full": "photos/attXFaOlBvaZ4TqsG-full.jpg",
+     "thumb": "photos/attXFaOlBvaZ4TqsG-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Streulistrasse 74a",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "expo-98-portuguese-national-pavilion",
+   "name": "Expo’98 Portuguese National Pavilion",
+   "types": [
+    "culture",
+    "outdoor"
+   ],
+   "architects": [
+    "Alvaro Siza Vieira"
+   ],
+   "time": "1998",
+   "year": 1998,
+   "city": "Lisbon",
+   "lat": 38.765763,
+   "lng": -9.095085,
+   "photos": [],
+   "address": "Alameda dos Oceanos 47a",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "faculty-of-architecture",
+   "name": "Faculty of Architecture",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Alvaro Siza Vieira"
+   ],
+   "time": "1986 - 1993",
+   "year": 1993,
+   "city": "Porto",
+   "lat": 41.150093,
+   "lng": -8.636349,
+   "photos": [],
+   "address": "Via Panorâmica Edgar Cardoso 215",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "filmhuset",
+   "name": "Filmhuset",
+   "types": [
+    "public"
+   ],
+   "architects": [
+    "Peter Celsing"
+   ],
+   "time": "1968-1971",
+   "year": 1971,
+   "city": "Stockholm",
+   "lat": 59.340115,
+   "lng": 18.101555,
+   "photos": [],
+   "address": "Borgvägen 1",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "frauenspital",
+   "name": "Frauenspital",
+   "types": [
+    "health"
+   ],
+   "architects": [
+    "Sylvia Gmür",
+    "Livio Vacchini"
+   ],
+   "time": "1993 - 2002",
+   "year": 2002,
+   "city": "Basel",
+   "lat": 47.562825,
+   "lng": 7.582851,
+   "photos": [
+    {
+     "full": "photos/attkFYrxrNNGh6TTR-full.jpg",
+     "thumb": "photos/attkFYrxrNNGh6TTR-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Spitalstrasse 21",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "freilager-albisrieden",
+   "name": "Freilager Albisrieden",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Meili Peter & Partner"
+   ],
+   "time": "2004-2010",
+   "year": 2010,
+   "city": "Zurich",
+   "lat": 47.380061,
+   "lng": 8.489681,
+   "photos": [
+    {
+     "full": "photos/attYFJ6dKJYOf3YT7-full.jpg",
+     "thumb": "photos/attYFJ6dKJYOf3YT7-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Freilagerstrass 51",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "fuji-broadcasting-center",
+   "name": "Fuji Broadcasting Center",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Kenzo Tange"
+   ],
+   "time": "1993-1996",
+   "year": 1996,
+   "city": "Tokyo",
+   "lat": 35.626583,
+   "lng": 139.774333,
+   "photos": [
+    {
+     "full": "photos/att8LVxBjIPCdMldp-full.jpg",
+     "thumb": "photos/att8LVxBjIPCdMldp-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "2 Chome-4-8 Daiba",
+   "country": "Japan",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "geovetenskapens-hus",
+   "name": "Geovetenskapens hus",
+   "types": [
+    "public"
+   ],
+   "architects": [
+    "Nyréns Arkitektkontor"
+   ],
+   "time": "1995-1997",
+   "year": 1997,
+   "city": "Stockholm",
+   "lat": 59.365359,
+   "lng": 18.0572,
+   "photos": [],
+   "address": "Svante Arrhenius väg 12",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "hallenbad-city",
+   "name": "Hallenbad City",
+   "types": [
+    "sport"
+   ],
+   "architects": [
+    "Hermann Herter"
+   ],
+   "time": "1939-1941",
+   "year": 1941,
+   "city": "Zurich",
+   "lat": 47.372087,
+   "lng": 8.532868,
+   "photos": [
+    {
+     "full": "photos/attCaFraariO5PcKh-full.jpg",
+     "thumb": "photos/attCaFraariO5PcKh-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Sihlstrasse 71",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "hard-turm-park-ii",
+   "name": "Hard Turm Park II",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Steib Gmür Geschwentner Kyburz"
+   ],
+   "time": "2012-2017",
+   "year": 2017,
+   "city": "Zurich",
+   "lat": 47.392219,
+   "lng": 8.506932,
+   "photos": [
+    {
+     "full": "photos/attY2QoioCfRyMQNb-full.jpg",
+     "thumb": "photos/attY2QoioCfRyMQNb-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Förrlibuckstrasse 223–229, Pfingstweidstrasse 110",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "helsinki-dreispitz",
+   "name": "Helsinki Dreispitz",
+   "types": [
+    "residential",
+    "office"
+   ],
+   "architects": [
+    "Herzog de Meuron"
+   ],
+   "time": "2012–2014",
+   "year": 2014,
+   "city": "Münchenstein",
+   "lat": 47.53218460083008,
+   "lng": 7.609628677368164,
+   "photos": [
+    {
+     "full": "photos/attrzqUz3nifIetwW-full.jpg",
+     "thumb": "photos/attrzqUz3nifIetwW-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Freilager-Platz 7",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "house-of-blues-hotel",
+   "name": "House of Blues Hotel",
+   "types": [
+    "mixed"
+   ],
+   "architects": [
+    "Bertrand Goldberg"
+   ],
+   "time": "1965",
+   "year": 1965,
+   "city": "Chicago",
+   "lat": 41.888708,
+   "lng": -87.629157,
+   "photos": [
+    {
+     "full": "photos/attKnG3c9L92CeICL-full.jpg",
+     "thumb": "photos/attKnG3c9L92CeICL-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "State Street",
+   "country": "USA",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "house-with-an-eye",
+   "name": "House with an Eye",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Anna Jach"
+   ],
+   "time": "2022-2023",
+   "year": 2023,
+   "city": "Zurich",
+   "lat": 47.358469,
+   "lng": 8.58006,
+   "photos": [
+    {
+     "full": "photos/attDzhG2KZCLM0F8Z-full.jpg",
+     "thumb": "photos/attDzhG2KZCLM0F8Z-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Waserstrasse 67",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "housing",
+   "name": "Housing",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Ernst Gisel"
+   ],
+   "time": "1959-1960",
+   "year": 1960,
+   "city": "Zurich",
+   "lat": 47.36329,
+   "lng": 8.564499,
+   "photos": [
+    {
+     "full": "photos/attXcQFp0jmBil7ze-full.jpg",
+     "thumb": "photos/attXcQFp0jmBil7ze-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Hegibachstrasse 54",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "housing-2",
+   "name": "Housing",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Valerio Olgiati"
+   ],
+   "time": "2012",
+   "year": 2012,
+   "city": "Zug",
+   "lat": 47.181158,
+   "lng": 8.514955,
+   "photos": [
+    {
+     "full": "photos/attvSyR2xaMe9CHMC-full.jpg",
+     "thumb": "photos/attvSyR2xaMe9CHMC-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Feldpark",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "housing-emi",
+   "name": "Housing EMI",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "EMI"
+   ],
+   "time": "2011-2015",
+   "year": 2015,
+   "city": "Zurich",
+   "lat": 47.371607,
+   "lng": 8.555664,
+   "photos": [
+    {
+     "full": "photos/att0oVS0YvUmX0cN8-full.jpg",
+     "thumb": "photos/att0oVS0YvUmX0cN8-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Steinwiesstrasse 63",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "housing-karowa-18",
+   "name": "Housing Karowa 18",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Henryk Dąbrowski",
+    "Jerzy Kuźmienko",
+    "Janusz Nowak",
+    "Piotr Sembrat",
+    "Adam Snopek"
+   ],
+   "time": "1978",
+   "year": 1978,
+   "city": "Warsaw",
+   "lat": 52.242611,
+   "lng": 21.017217,
+   "photos": [
+    {
+     "full": "photos/attl9NH6yuYLBxkD6-full.jpg",
+     "thumb": "photos/attl9NH6yuYLBxkD6-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Karowa 18",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "housing-kozia-street",
+   "name": "Housing Kozia Street",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Jerzy Kuźmienko",
+    "Piotr Sembrat"
+   ],
+   "time": "1974-1976",
+   "year": 1976,
+   "city": "Warsaw",
+   "lat": 52.244574,
+   "lng": 21.0122105,
+   "photos": [],
+   "address": "Kozia 9",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "hrazdan-stadium",
+   "name": "Hrazdan Stadium",
+   "types": [
+    "sport"
+   ],
+   "architects": [
+    "Koryun Hakobyan",
+    "Gurgen Musheghyan"
+   ],
+   "time": "1969–1970",
+   "year": 1970,
+   "city": "Yerevan",
+   "lat": 40.180367,
+   "lng": 44.49467,
+   "photos": [
+    {
+     "full": "photos/attNWlCSj7XtYqwEK-full.jpg",
+     "thumb": "photos/attNWlCSj7XtYqwEK-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Hrazdan Gorge 1",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "institute-for-hospital-pharmaceuticals",
+   "name": "Institute for Hospital Pharmaceuticals",
+   "types": [
+    "health"
+   ],
+   "architects": [
+    "Herzog de Meuron"
+   ],
+   "time": "1993 - 2002",
+   "year": 2002,
+   "city": "Basel",
+   "lat": 47.563191,
+   "lng": 7.583306,
+   "photos": [
+    {
+     "full": "photos/attbnhy2cCiXIwn30-full.jpg",
+     "thumb": "photos/attbnhy2cCiXIwn30-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Spitalstrasse 26",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "juliertheater",
+   "name": "Juliertheater",
+   "types": [
+    "theatre"
+   ],
+   "architects": [
+    "Giovanni Netzer"
+   ],
+   "time": "2018",
+   "year": 2018,
+   "city": "Silvaplana",
+   "lat": 46.471928,
+   "lng": 9.726798,
+   "photos": [
+    {
+     "full": "photos/attoU88KHpZX6ogDR-full.jpg",
+     "thumb": "photos/attoU88KHpZX6ogDR-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Julierpass",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "jumex-museum",
+   "name": "Jumex Museum",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "David Chipperfield Architects"
+   ],
+   "time": "2013",
+   "year": 2013,
+   "city": "Mexico City",
+   "lat": 19.44054,
+   "lng": -99.203601,
+   "photos": [
+    {
+     "full": "photos/attPMvYE43HD1AYeZ-full.jpg",
+     "thumb": "photos/attPMvYE43HD1AYeZ-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Ferrocarril a Cuernavaca 303",
+   "country": "Mexico",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kantonsschule-hottingen",
+   "name": "Kantonsschule Hottingen",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Adolf Carl Müller"
+   ],
+   "time": "1939-1949",
+   "year": 1949,
+   "city": "Zurich",
+   "lat": 47.368438,
+   "lng": 8.552824,
+   "photos": [
+    {
+     "full": "photos/attc0SGlXVdnseaKz-full.jpg",
+     "thumb": "photos/attc0SGlXVdnseaKz-thumb.jpg",
+     "caption": ""
+    }
+   ],
+   "address": "Minervastrasse 14, 16",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kantonsschule-ramibuhl",
+   "name": "Kantonsschule Rämibühl",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Eduard Neuenschwander"
+   ],
+   "time": "1966-1970",
+   "year": 1970,
+   "city": "Zurich",
+   "lat": 47.372201,
+   "lng": 8.552104,
+   "photos": [
+    {
+     "full": "photos/attqJpMYjmvNMT4mr-full.jpg",
+     "thumb": "photos/attqJpMYjmvNMT4mr-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Zürichbergstrasse 6, 10",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kantonsschule-zug",
+   "name": "Kantonsschule Zug",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Hafner & Wiederkehr"
+   ],
+   "time": "1975",
+   "year": 1975,
+   "city": "Zug",
+   "lat": 47.174699,
+   "lng": 8.523551,
+   "photos": [
+    {
+     "full": "photos/attcjOhXQ4VXn5YF4-full.jpg",
+     "thumb": "photos/attcjOhXQ4VXn5YF4-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/attRYZmCcciGTQOCA-full.jpg",
+     "thumb": "photos/attRYZmCcciGTQOCA-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Lüssiweg 24",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "karen-demirchyan-complex",
+   "name": "Karen Demirchyan Complex",
+   "types": [
+    "sport",
+    "culture"
+   ],
+   "architects": [
+    "A. Tarkhanian",
+    "S. Khachikian",
+    "G. Poghosian",
+    "G. Musheghian"
+   ],
+   "time": "1983",
+   "year": 1983,
+   "city": "Yerevan",
+   "lat": 40.188228,
+   "lng": 44.483189,
+   "photos": [
+    {
+     "full": "photos/attgbX8wqLxsUNj3f-full.jpg",
+     "thumb": "photos/attgbX8wqLxsUNj3f-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Tsitsernakaberdi zbosaygi 1",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kirchgemeindehaus-hottingen",
+   "name": "Kirchgemeindehaus Hottingen",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Karl Flatz"
+   ],
+   "time": "1958-1959",
+   "year": 1959,
+   "city": "Zurich",
+   "lat": 47.368263,
+   "lng": 8.558611,
+   "photos": [],
+   "address": "Asylstrasse 32, 36",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kongresshaus-zurich",
+   "name": "Kongresshaus Zürich",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Diener Diener Architekten"
+   ],
+   "time": "2017-2021",
+   "year": 2021,
+   "city": "Zurich",
+   "lat": 47.365684,
+   "lng": 8.537864,
+   "photos": [
+    {
+     "full": "photos/attEbtJ4wapLYNvqw-full.jpg",
+     "thumb": "photos/attEbtJ4wapLYNvqw-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Claridenstrasse 5",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kriminalpolizei-stadt-zurich",
+   "name": "Kriminalpolizei Stadt Zürich",
+   "types": [
+    "public",
+    "office"
+   ],
+   "architects": [
+    "Penzel Valier"
+   ],
+   "time": "2021",
+   "year": 2021,
+   "city": "Zurich",
+   "lat": 47.392543,
+   "lng": 8.51234,
+   "photos": [
+    {
+     "full": "photos/attZ4gCwgO3TMhxrV-full.jpg",
+     "thumb": "photos/attZ4gCwgO3TMhxrV-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Förrlibuckstrasse 120",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kunsthaus-bregenz",
+   "name": "Kunsthaus Bregenz",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Peter Zumthor"
+   ],
+   "time": "1990–1997",
+   "year": 1997,
+   "city": "Bregenz",
+   "lat": 47.504696,
+   "lng": 9.747451,
+   "photos": [
+    {
+     "full": "photos/attAIzrCUfswVhIp6-full.jpg",
+     "thumb": "photos/attAIzrCUfswVhIp6-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Karl-Tizian-Platz",
+   "country": "Austria",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kunsthaus-zurich-i",
+   "name": "Kunsthaus Zurich I",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Karl Moser"
+   ],
+   "time": "1907-1910, 1924-1925",
+   "year": 1910,
+   "city": "Zurich",
+   "lat": 47.370146,
+   "lng": 8.548024,
+   "photos": [
+    {
+     "full": "photos/att0NtgOloL14Kw7b-full.jpg",
+     "thumb": "photos/att0NtgOloL14Kw7b-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Heimplatz 1/Hirschengraben 2",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kunsthaus-zurich-ii",
+   "name": "Kunsthaus Zurich II",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Gebrüder Pfister"
+   ],
+   "time": "1954-1958",
+   "year": 1958,
+   "city": "Zurich",
+   "lat": 47.37058,
+   "lng": 8.547857,
+   "photos": [
+    {
+     "full": "photos/attAyr8kV7ygiUtIf-full.jpg",
+     "thumb": "photos/attAyr8kV7ygiUtIf-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Heimplatz 1/Hirschengraben 2",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kunsthaus-zurich-iii",
+   "name": "Kunsthaus Zurich III",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Erwin Müller"
+   ],
+   "time": "1973-1976",
+   "year": 1976,
+   "city": "Zurich",
+   "lat": 47.369859,
+   "lng": 8.547775,
+   "photos": [
+    {
+     "full": "photos/attvxuedXvfY2tsou-full.jpg",
+     "thumb": "photos/attvxuedXvfY2tsou-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Heimplatz 1/Hirschengraben 2",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kunsthaus-zurich-museum-extension",
+   "name": "Kunsthaus Zurich Museum Extension",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "David Chipperfield"
+   ],
+   "time": "2015-2020",
+   "year": 2020,
+   "city": "Zurich",
+   "lat": 47.370988,
+   "lng": 8.548951,
+   "photos": [
+    {
+     "full": "photos/att1lCdkd9V4xxmde-full.jpg",
+     "thumb": "photos/att1lCdkd9V4xxmde-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/attgayBnBwZOr07sH-full.jpg",
+     "thumb": "photos/attgayBnBwZOr07sH-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Heimplatz 5",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "kunstmuseum-liechtenstein",
+   "name": "Kunstmuseum Liechtenstein",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Christian Kerez"
+   ],
+   "time": "2000",
+   "year": 2000,
+   "city": "Vaduz",
+   "lat": 47.13949966430664,
+   "lng": 9.522097,
+   "photos": [
+    {
+     "full": "photos/attqEC7HunVLVERYB-full.jpg",
+     "thumb": "photos/attqEC7HunVLVERYB-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Städtle 32",
+   "country": "Liechtenstein",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "la-congiunta",
+   "name": "La Congiunta",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Peter Märkli"
+   ],
+   "time": "1992",
+   "year": 1992,
+   "city": "Giornico",
+   "lat": 46.40567,
+   "lng": 8.870444,
+   "photos": [
+    {
+     "full": "photos/attCSSa0Hzg6aVot6-full.jpg",
+     "thumb": "photos/attCSSa0Hzg6aVot6-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Giornico",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "la-ferriera",
+   "name": "La Ferriera",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Livio Vacchini",
+    "Luca Andina"
+   ],
+   "time": "2000-2003",
+   "year": 2003,
+   "city": "Locarno",
+   "lat": 46.169044,
+   "lng": 8.798349,
+   "photos": [
+    {
+     "full": "photos/attzUKqHLicqMM809-full.jpg",
+     "thumb": "photos/attzUKqHLicqMM809-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Via Antonio Ciseri 13",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "leutschenbach-school",
+   "name": "Leutschenbach School",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Christian Kerez"
+   ],
+   "time": "2009",
+   "year": 2009,
+   "city": "Zurich",
+   "lat": 47.413472,
+   "lng": 8.562535,
+   "photos": [
+    {
+     "full": "photos/attrA8n4LpFInn88o-full.jpg",
+     "thumb": "photos/attrA8n4LpFInn88o-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Saatlenfussweg 3",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "lodzki-dom-kultury",
+   "name": "Łódzki Dom Kultury",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Wiesław Lisowski",
+    "Design Lab Group (renovation)"
+   ],
+   "time": "1935–1939",
+   "year": 1939,
+   "city": "Łódź",
+   "lat": 51.769471,
+   "lng": 19.461915,
+   "photos": [
+    {
+     "full": "photos/attOTYzo3SWiFabtI-full.jpg",
+     "thumb": "photos/attOTYzo3SWiFabtI-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Romualda Traugutta 18",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "maison-hermes",
+   "name": "Maison Hermès",
+   "types": [
+    "commercial"
+   ],
+   "architects": [
+    "Renzo Piano"
+   ],
+   "time": "1998-2001",
+   "year": 2001,
+   "city": "Tokyo",
+   "lat": 35.671957,
+   "lng": 139.763392,
+   "photos": [
+    {
+     "full": "photos/atte5iNNm38QJObyA-full.jpg",
+     "thumb": "photos/atte5iNNm38QJObyA-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "5 Chome-4-1 Ginza",
+   "country": "Japan",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "manifesto-city-1",
+   "name": "Manifesto City 1",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Lacaton Vassal"
+   ],
+   "time": "2005",
+   "year": 2005,
+   "city": "Mulhouse",
+   "lat": 47.754102,
+   "lng": 7.322799,
+   "photos": [
+    {
+     "full": "photos/attZBilE3ZK2uyWX9-full.jpg",
+     "thumb": "photos/attZBilE3ZK2uyWX9-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "30 Pass. de l'Orme",
+   "country": "France",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "manifesto-city-2",
+   "name": "Manifesto City 2",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Duncan Lewis and Herve Potin"
+   ],
+   "time": "2004-2005",
+   "year": 2005,
+   "city": "Mulhouse",
+   "lat": 47.754307,
+   "lng": 7.322755,
+   "photos": [
+    {
+     "full": "photos/attCi0BSMNcz9Awaq-full.jpg",
+     "thumb": "photos/attCi0BSMNcz9Awaq-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Rue Jean Jaures",
+   "country": "France",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "manifesto-city-3",
+   "name": "Manifesto City 3",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Shigeru Ban und Jean de Gastines"
+   ],
+   "time": "2004-2005",
+   "year": 2005,
+   "city": "Mulhouse",
+   "lat": 47.753865,
+   "lng": 7.323378,
+   "photos": [],
+   "address": "Rue Jean Jaures",
+   "country": "France",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "marina-city",
+   "name": "Marina City",
+   "types": [
+    "residential",
+    "mixed"
+   ],
+   "architects": [
+    "Bertrand Goldberg"
+   ],
+   "time": "1964-1968",
+   "year": 1968,
+   "city": "Chicago",
+   "lat": 41.887852,
+   "lng": -87.629159,
+   "photos": [
+    {
+     "full": "photos/attQz9NUzNiP3DIBB-full.jpg",
+     "thumb": "photos/attQz9NUzNiP3DIBB-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "State Street",
+   "country": "USA",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "market-hall",
+   "name": "Market Hall",
+   "types": [
+    "outdoor"
+   ],
+   "architects": [
+    "Marie-José Van Hee",
+    "Robbrecht & Daem"
+   ],
+   "time": "2012",
+   "year": 2012,
+   "city": "Ghent",
+   "lat": 51.053979,
+   "lng": 3.724412,
+   "photos": [
+    {
+     "full": "photos/att2jN5thZ3M4O4aO-full.jpg",
+     "thumb": "photos/att2jN5thZ3M4O4aO-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Goudenleeuwplein",
+   "country": "Belgium",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "messe-basel",
+   "name": "Messe Basel",
+   "types": [],
+   "architects": [
+    "Herzog de Meuron"
+   ],
+   "time": "2013",
+   "year": 2013,
+   "city": "Basel",
+   "lat": 47.564477,
+   "lng": 7.602098,
+   "photos": [
+    {
+     "full": "photos/attTtpviXpjJPwSbM-full.jpg",
+     "thumb": "photos/attTtpviXpjJPwSbM-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Messeplatz 10",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "metsamor-cultural-house",
+   "name": "Metsamor Cultural House",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Martin Mikayelyan"
+   ],
+   "time": "1969",
+   "year": 1969,
+   "city": "Metsamor",
+   "lat": 40.143842,
+   "lng": 44.120888,
+   "photos": [
+    {
+     "full": "photos/attXRTyyW37TXNjF4-full.jpg",
+     "thumb": "photos/attXRTyyW37TXNjF4-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "mfo-park",
+   "name": "MFO Park",
+   "types": [
+    "outdoor"
+   ],
+   "architects": [
+    "Burckhardt + Partner"
+   ],
+   "time": "2001-2002",
+   "year": 2002,
+   "city": "Zurich",
+   "lat": 47.412119,
+   "lng": 8.540226,
+   "photos": [
+    {
+     "full": "photos/attuE1Bih88SCXUFu-full.jpg",
+     "thumb": "photos/attuE1Bih88SCXUFu-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "MFO Park",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "mlotek-the-hammer",
+   "name": "Młotek (The Hammer)",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Jan Bogusławski",
+    "Bohdan Gniewiewski"
+   ],
+   "time": "1964-1976",
+   "year": 1976,
+   "city": "Warsaw",
+   "lat": 52.233718,
+   "lng": 21.025231,
+   "photos": [
+    {
+     "full": "photos/atteqgkxs25lxXRpW-full.jpg",
+     "thumb": "photos/atteqgkxs25lxXRpW-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Smolna 8",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "monte-verita-sanatorium",
+   "name": "Monte Verità Sanatorium",
+   "types": [
+    "hotel"
+   ],
+   "architects": [
+    "Anselmo Secondo",
+    "Livio Vacchini"
+   ],
+   "time": "1909, 1970",
+   "year": 1909,
+   "city": "Ascona",
+   "lat": 46.158493,
+   "lng": 8.762696,
+   "photos": [
+    {
+     "full": "photos/att7UoN9357Yf3qIz-full.jpg",
+     "thumb": "photos/att7UoN9357Yf3qIz-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Str. Collina 84",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "montwill-mirecki-estate",
+   "name": "Montwiłł-Mirecki Estate",
+   "types": [],
+   "architects": [
+    "Jerzy Berliner",
+    "Jan Łukasik",
+    "Miruta Słońska",
+    "Witold Szereszewski"
+   ],
+   "time": "1928-1931",
+   "year": 1931,
+   "city": "Łódź",
+   "lat": 51.774376,
+   "lng": 19.414492,
+   "photos": [],
+   "address": "Feliksa Perla 87",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "ms1-museum-of-art",
+   "name": "ms1 Museum of Art",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Adolf Zeligson",
+    "Design Lab Group (renovation)"
+   ],
+   "time": "1896-1902",
+   "year": 1902,
+   "city": "Łódź",
+   "lat": 51.771844,
+   "lng": 19.448283,
+   "photos": [],
+   "address": "Pułkownika Doktora Stanisława Więckowskiego 36",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "ms2-museum-of-art",
+   "name": "ms2 Museum of Art",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Hilary Majewski"
+   ],
+   "time": "1872–1892",
+   "year": 1892,
+   "city": "Łódź",
+   "lat": 51.778823,
+   "lng": 19.446509,
+   "photos": [],
+   "address": "Ogrodowa 19",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "museu-dos-coches",
+   "name": "Museu dos Coches",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Paulo Mendes da Rocha"
+   ],
+   "time": "2015",
+   "year": 2015,
+   "city": "Lisbon",
+   "lat": 38.696864,
+   "lng": -9.197987,
+   "photos": [
+    {
+     "full": "photos/attqqewSi5PX4vot9-full.jpg",
+     "thumb": "photos/attqqewSi5PX4vot9-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Av. da Índia 136",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "musical-school-after-alexander-spendiaryan",
+   "name": "Musical school after Alexander Spendiaryan",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Ruben Zubietian"
+   ],
+   "time": "1971",
+   "year": 1971,
+   "city": "Yerevan",
+   "lat": 40.804737,
+   "lng": 43.850417,
+   "photos": [],
+   "address": "27 Chaykovski St",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "new-national-museum",
+   "name": "New National Museum",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Karel Prager",
+    "Jiří Kadeřábek",
+    "Jiří Albrecht"
+   ],
+   "time": "1937, 1968–1973",
+   "year": 1937,
+   "city": "Prague",
+   "lat": 50.079932,
+   "lng": 14.432072,
+   "photos": [
+    {
+     "full": "photos/attsr4NrVxPaBthnW-full.jpg",
+     "thumb": "photos/attsr4NrVxPaBthnW-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Vinohradská 52/1",
+   "country": "Czech Republic",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "northern-ray-towers",
+   "name": "Northern Ray Towers",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Elite Group"
+   ],
+   "time": "2013",
+   "year": 2013,
+   "city": "Yerevan",
+   "lat": 40.203609,
+   "lng": 44.516727,
+   "photos": [
+    {
+     "full": "photos/attl6Tc1nWe0x36YU-full.jpg",
+     "thumb": "photos/attl6Tc1nWe0x36YU-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Nairi Zaryan 74 Street",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "osiedle-przyczolek-grochowski",
+   "name": "Osiedle Przyczółek Grochowski",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Oskar Hansen",
+    "Zofia Hansen"
+   ],
+   "time": "1964-1974",
+   "year": 1974,
+   "city": "Warsaw",
+   "lat": 52.234207,
+   "lng": 21.078899,
+   "photos": [],
+   "address": "Ostrobramska, Cyrklowa, Zymierskiego, Motorowa, Bracławska",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "palazzo-degli-uffici-eur",
+   "name": "Palazzo degli Uffici EUR",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Gaetano Minnucci"
+   ],
+   "time": "1937-1939",
+   "year": 1939,
+   "city": "Rome",
+   "lat": 41.836326,
+   "lng": 12.468448,
+   "photos": [
+    {
+     "full": "photos/attnLDAk3inXglvLO-full.jpg",
+     "thumb": "photos/attnLDAk3inXglvLO-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Largo Virgilio Testa 23",
+   "country": "Italy",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "palazzo-della-civilta-italiana-eur",
+   "name": "Palazzo della Civiltà Italiana EUR",
+   "types": [],
+   "architects": [
+    "Giovanni Guerrini",
+    "Ernesto Bruno La Padula",
+    "Mario Romano"
+   ],
+   "time": "1942",
+   "year": 1942,
+   "city": "Rome",
+   "lat": 41.836789,
+   "lng": 12.465212,
+   "photos": [
+    {
+     "full": "photos/attJP8jn68zQetqOQ-full.jpg",
+     "thumb": "photos/attJP8jn68zQetqOQ-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Quadrato della Concordia",
+   "country": "Italy",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "palestra-livio-vacchini",
+   "name": "Palestra Livio Vacchini",
+   "types": [
+    "sport"
+   ],
+   "architects": [
+    "Livio Vacchini",
+    "Marco Azzola"
+   ],
+   "time": "1995-1997",
+   "year": 1997,
+   "city": "Losone",
+   "lat": 46.173276,
+   "lng": 8.752472,
+   "photos": [
+    {
+     "full": "photos/attqERs711subSDR9-full.jpg",
+     "thumb": "photos/attqERs711subSDR9-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Via Arbigo 15",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "parliament-building-in-vaduz",
+   "name": "Parliament building in Vaduz",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Hansjörg Göritz"
+   ],
+   "time": "2008",
+   "year": 2008,
+   "city": "Vaduz",
+   "lat": 47.137729,
+   "lng": 9.522677,
+   "photos": [
+    {
+     "full": "photos/attKKBSGWu41WlEBp-full.jpg",
+     "thumb": "photos/attKKBSGWu41WlEBp-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Peter-Kaiser-Platz 3",
+   "country": "Liechtenstein",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "pavilion-of-knowledge",
+   "name": "Pavilion of Knowledge",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "João Luís Carrilho da Graça"
+   ],
+   "time": "1998",
+   "year": 1998,
+   "city": "Lisbon",
+   "lat": 38.762281,
+   "lng": -9.095582,
+   "photos": [
+    {
+     "full": "photos/attGa9vbmzDZ01yqZ-full.jpg",
+     "thumb": "photos/attGa9vbmzDZ01yqZ-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Largo José Mariano Gago",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "piazza-sant-ignazio",
+   "name": "Piazza Sant'Ignazio",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Filippo Raguzzini"
+   ],
+   "time": "1727-1728",
+   "year": 1728,
+   "city": "Rome",
+   "lat": 41.899289,
+   "lng": 12.479504,
+   "photos": [
+    {
+     "full": "photos/attYEviKtPW9hPE8f-full.jpg",
+     "thumb": "photos/attYEviKtPW9hPE8f-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Piazza San Ignazio 152",
+   "country": "Italy",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "piscina-das-mares",
+   "name": "Piscina das Marés",
+   "types": [
+    "outdoor"
+   ],
+   "architects": [
+    "Alvaro Siza Vieira"
+   ],
+   "time": "1966",
+   "year": 1966,
+   "city": "Leça da Palmeira",
+   "lat": 41.193084,
+   "lng": -8.707254,
+   "photos": [],
+   "address": "Av. Liberdade",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "pkp-station-powisle",
+   "name": "PKP Station Powiśle",
+   "types": [
+    "infrastructure"
+   ],
+   "architects": [
+    "Arseniusz Romanowicz",
+    "Piotr Szymaniak"
+   ],
+   "time": "1954–1963",
+   "year": 1963,
+   "city": "Warsaw",
+   "lat": 52.234078,
+   "lng": 21.029895,
+   "photos": [
+    {
+     "full": "photos/att2h6u1AsE8VvBDM-full.jpg",
+     "thumb": "photos/att2h6u1AsE8VvBDM-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Leona Kruczkowskiego 3B",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "power-station-birsfelden",
+   "name": "Power station Birsfelden",
+   "types": [
+    "infrastructure"
+   ],
+   "architects": [
+    "Hans Hofmann"
+   ],
+   "time": "1951-1954",
+   "year": 1954,
+   "city": "Birsfelden",
+   "lat": 47.560625,
+   "lng": 7.625758,
+   "photos": [
+    {
+     "full": "photos/att58CLzkeqy18QnV-full.jpg",
+     "thumb": "photos/att58CLzkeqy18QnV-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/attSp5C7aOmWpnqXz-full.jpg",
+     "thumb": "photos/attSp5C7aOmWpnqXz-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Hofstrasse",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "rehab",
+   "name": "Rehab",
+   "types": [
+    "health"
+   ],
+   "architects": [
+    "Herzog de Meuron"
+   ],
+   "time": "1998-1999",
+   "year": 1999,
+   "city": "Basel",
+   "lat": 47.572203,
+   "lng": 7.559457,
+   "photos": [
+    {
+     "full": "photos/attToFDsKixwHCqPG-full.jpg",
+     "thumb": "photos/attToFDsKixwHCqPG-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/attpy9druGMQWt0Eu-full.jpg",
+     "thumb": "photos/attpy9druGMQWt0Eu-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Im Burgfelderhof 40",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "reiyukai-shakaden-temple",
+   "name": "Reiyukai Shakaden Temple",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Takenaka Corporation"
+   ],
+   "time": "1975",
+   "year": 1975,
+   "city": "Tokyo",
+   "lat": 35.661115,
+   "lng": 139.742213,
+   "photos": [
+    {
+     "full": "photos/atteNRTY7XXdK7BJY-full.jpg",
+     "thumb": "photos/atteNRTY7XXdK7BJY-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Sannen-Zaka Slope, Azabudai 1",
+   "country": "Japan",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "religious-congregation-of-the-society-of-st-francis-de-sales",
+   "name": "Religious congregation of the Society of St. Francis de Sales",
+   "types": [
+    "sacral",
+    "residential"
+   ],
+   "architects": [],
+   "time": "",
+   "year": null,
+   "city": "Łódź",
+   "lat": 51.777785,
+   "lng": 19.481192,
+   "photos": [
+    {
+     "full": "photos/attGnVNudqich1cHE-full.jpg",
+     "thumb": "photos/attGnVNudqich1cHE-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/att0nawPyDweeXfrl-full.jpg",
+     "thumb": "photos/att0nawPyDweeXfrl-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Dr. Stefana Kopcińskiego 1/3, 90-242 Łódź",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "republic-square",
+   "name": "Republic Square",
+   "types": [
+    "outdoor"
+   ],
+   "architects": [
+    "Alexander Tamanian"
+   ],
+   "time": "1924-1950",
+   "year": 1950,
+   "city": "Yerevan",
+   "lat": 40.177629,
+   "lng": 44.512787,
+   "photos": [
+    {
+     "full": "photos/attwNVlypuJCML8Yl-full.jpg",
+     "thumb": "photos/attwNVlypuJCML8Yl-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Republic Square",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "republic-square-yerevan-metro",
+   "name": "Republic Square (Yerevan Metro)",
+   "types": [
+    "mixed"
+   ],
+   "architects": [
+    "Jim Torosyan",
+    "Mkrtich Minasyan"
+   ],
+   "time": "1981",
+   "year": 1981,
+   "city": "Yerevan",
+   "lat": 40.178599,
+   "lng": 44.51603,
+   "photos": [
+    {
+     "full": "photos/attaWcieaHSk00RwV-full.jpg",
+     "thumb": "photos/attaWcieaHSk00RwV-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Aram Street",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "residential-buildings-at-solidarnosci-roundabout",
+   "name": "Residential buildings at Solidarności Roundabout",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Józef Piestrzyński"
+   ],
+   "time": "",
+   "year": null,
+   "city": "Łódź",
+   "lat": 51.778457,
+   "lng": 19.479765,
+   "photos": [
+    {
+     "full": "photos/attAb5jrkay0oPZkq-full.jpg",
+     "thumb": "photos/attAb5jrkay0oPZkq-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Uniwersytecka 50",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "ricola",
+   "name": "Ricola",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Herzog de Meuron"
+   ],
+   "time": "1998-1999",
+   "year": 1999,
+   "city": "Laufen",
+   "lat": 47.423762,
+   "lng": 7.502826,
+   "photos": [
+    {
+     "full": "photos/attrayZRmunaBc7TJ-full.jpg",
+     "thumb": "photos/attrayZRmunaBc7TJ-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Baselstrasse 31",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "ricola-2",
+   "name": "Ricola",
+   "types": [],
+   "architects": [
+    "Herzog de Meuron"
+   ],
+   "time": "1967",
+   "year": 1967,
+   "city": "Laufen",
+   "lat": 47.423984,
+   "lng": 7.507496,
+   "photos": [
+    {
+     "full": "photos/attACJFgvg9UHujD2-full.jpg",
+     "thumb": "photos/attACJFgvg9UHujD2-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Baselstrasse 89",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "ronchamp-gatehouse-and-monastery",
+   "name": "Ronchamp Gatehouse and Monastery",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Renzo Piano Building Workshop"
+   ],
+   "time": "2006 - 2011",
+   "year": 2011,
+   "city": "Ronchamp",
+   "lat": 47.703865,
+   "lng": 6.619392,
+   "photos": [
+    {
+     "full": "photos/attoF8MlgQywPv03C-full.jpg",
+     "thumb": "photos/attoF8MlgQywPv03C-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Rue de la Chapelle 13",
+   "country": "France",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "rossiya-mall",
+   "name": "Rossiya Mall",
+   "types": [
+    "commercial"
+   ],
+   "architects": [
+    "Artur Tarkhanyan"
+   ],
+   "time": "1975",
+   "year": 1975,
+   "city": "Yerevan",
+   "lat": 40.172019,
+   "lng": 44.512919,
+   "photos": [
+    {
+     "full": "photos/attJois2hXIi5ZI84-full.jpg",
+     "thumb": "photos/attJois2hXIi5ZI84-thumb.jpg",
+     "caption": ""
+    }
+   ],
+   "address": "16 Tigran Mets avenue",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "sarp-pavilion",
+   "name": "SARP Pavilion",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Marek Bieniewski",
+    "Jerzy Józefowicz"
+   ],
+   "time": "1962-1968",
+   "year": 1968,
+   "city": "Warsaw",
+   "lat": 52.234179,
+   "lng": 21.023838,
+   "photos": [],
+   "address": "Foksal 1",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "serralves-museum",
+   "name": "Serralves Museum",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Alvaro Siza Vieira"
+   ],
+   "time": "1999",
+   "year": 1999,
+   "city": "Porto",
+   "lat": 41.159222,
+   "lng": -8.659577,
+   "photos": [
+    {
+     "full": "photos/attHay5TKyAN7TnXr-full.jpg",
+     "thumb": "photos/attHay5TKyAN7TnXr-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Rua de Serralves 1052",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "sevan-writers-house",
+   "name": "Sevan Writers House",
+   "types": [
+    "residential",
+    "culture"
+   ],
+   "architects": [
+    "Gevorg Kochar",
+    "Mikael Mazmanyan"
+   ],
+   "time": "1935",
+   "year": 1935,
+   "city": "Sevan",
+   "lat": 40.5628048,
+   "lng": 45.011984,
+   "photos": [
+    {
+     "full": "photos/attiWWPVmC2SAZ9VS-full.jpg",
+     "thumb": "photos/attiWWPVmC2SAZ9VS-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "7 Dzknorsner street",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "skogskapellet",
+   "name": "Skogskapellet",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Gunnar Asplund"
+   ],
+   "time": "1920",
+   "year": 1920,
+   "city": "Enskede, Stockholm",
+   "lat": 59.274093,
+   "lng": 18.103461,
+   "photos": [],
+   "address": "Sockenvägen 492",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "skogskyrkogarden-visitor-center",
+   "name": "Skogskyrkogården Visitor Center",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Gunnar Asplund"
+   ],
+   "time": "1923",
+   "year": 1923,
+   "city": "Enskede, Stockholm",
+   "lat": 59.270918,
+   "lng": 17.890044,
+   "photos": [],
+   "address": "Kapellslingan 19, Kvarter 50",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "st-benedict-s-chapel",
+   "name": "St Benedict's Chapel",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Peter Zumthor"
+   ],
+   "time": "1985-1989",
+   "year": 1989,
+   "city": "Sumvitg",
+   "lat": 46.734841,
+   "lng": 8.939015,
+   "photos": [
+    {
+     "full": "photos/atttG9blLrzTGruwK-full.jpg",
+     "thumb": "photos/atttG9blLrzTGruwK-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Via sur Val",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "stadelhofen-station",
+   "name": "Stadelhofen Station",
+   "types": [
+    "public"
+   ],
+   "architects": [
+    "Santiago Calatrava",
+    "Arnold Amsler",
+    "Werner Rüeger"
+   ],
+   "time": "1984-1990",
+   "year": 1990,
+   "city": "Zurich",
+   "lat": 47.366647,
+   "lng": 8.548726,
+   "photos": [
+    {
+     "full": "photos/att0xm7tHR1zhUq63-full.jpg",
+     "thumb": "photos/att0xm7tHR1zhUq63-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Schanzengasse",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "stadelhoferpassage",
+   "name": "Stadelhoferpassage",
+   "types": [
+    "commercial"
+   ],
+   "architects": [
+    "Ernst Gisel"
+   ],
+   "time": "1980-1983",
+   "year": 1983,
+   "city": "Zurich",
+   "lat": 47.367011,
+   "lng": 8.54775,
+   "photos": [
+    {
+     "full": "photos/attKcqJM7YEcVJURV-full.jpg",
+     "thumb": "photos/attKcqJM7YEcVJURV-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/att8AWM5X5zFQkWvU-full.jpg",
+     "thumb": "photos/att8AWM5X5zFQkWvU-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Stadelhoferstrasse 18, 20, 22, 24, 28, 30",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "stockholm-public-library",
+   "name": "Stockholm Public Library",
+   "types": [
+    "public"
+   ],
+   "architects": [
+    "Gunnar Asplund"
+   ],
+   "time": "1928",
+   "year": 1928,
+   "city": "Stockholm",
+   "lat": 59.343342,
+   "lng": 18.054755,
+   "photos": [],
+   "address": "Odengatan 53",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "stockholm-university-library",
+   "name": "Stockholm University Library",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Ralph Erskine"
+   ],
+   "time": "1983",
+   "year": 1983,
+   "city": "Stockholm",
+   "lat": 59.363588,
+   "lng": 18.060922,
+   "photos": [],
+   "address": "Universitetsvägen 14D",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "sven-harrys-konstmuseum",
+   "name": "Sven-Harrys Konstmuseum",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "Wingårdh Architects"
+   ],
+   "time": "2011",
+   "year": 2011,
+   "city": "Stockholm",
+   "lat": 59.339495,
+   "lng": 18.04398,
+   "photos": [],
+   "address": "Eastmansvägen 10",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "swiss-re",
+   "name": "Swiss Re",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Diener Diener Architekten"
+   ],
+   "time": "2008-2017",
+   "year": 2017,
+   "city": "Zurich",
+   "lat": 47.359885,
+   "lng": 8.535189,
+   "photos": [
+    {
+     "full": "photos/attzLR70u6Le2T8AE-full.jpg",
+     "thumb": "photos/attzLR70u6Le2T8AE-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Mythenquai 50/60",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "swiss-re-next",
+   "name": "Swiss Re Next",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Diener Diener Architekten"
+   ],
+   "time": "2008-2017",
+   "year": 2017,
+   "city": "Zurich",
+   "lat": 47.359885,
+   "lng": 8.535189,
+   "photos": [
+    {
+     "full": "photos/attTo6XZxIthaLsTl-full.jpg",
+     "thumb": "photos/attTo6XZxIthaLsTl-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Mythenquai 50/60",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "srodmiejska-dzielnica-mieszkaniowa-downtown-residential-district",
+   "name": "Śródmiejska Dzielnica Mieszkaniowa Downtown Residential District",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Aleksander Zwierka"
+   ],
+   "time": "1975–1982",
+   "year": 1982,
+   "city": "Łódź",
+   "lat": 51.757358,
+   "lng": 19.460289,
+   "photos": [
+    {
+     "full": "photos/attl7l1k4CIqPL3xA-full.jpg",
+     "thumb": "photos/attl7l1k4CIqPL3xA-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Józefa Piłsudskiego 7",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "tama-art-university-library",
+   "name": "Tama Art University Library",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Toyo Ito"
+   ],
+   "time": "2007",
+   "year": 2007,
+   "city": "Tokyo",
+   "lat": 35.611606,
+   "lng": 139.351217,
+   "photos": [
+    {
+     "full": "photos/attzIJW7wyR8fzfTc-full.jpg",
+     "thumb": "photos/attzIJW7wyR8fzfTc-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "2 Chome-1723 Yarimizu",
+   "country": "Japan",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "tanzhaus",
+   "name": "Tanzhaus",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Barozzi Veiga"
+   ],
+   "time": "2014-2019",
+   "year": 2019,
+   "city": "Zurich",
+   "lat": 47.388672,
+   "lng": 8.530334,
+   "photos": [
+    {
+     "full": "photos/attHpUR13JSTq1lKQ-full.jpg",
+     "thumb": "photos/attHpUR13JSTq1lKQ-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Wasserwerkstrasse 127a",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "teachers-training-college",
+   "name": "Teachers’ Training College",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Alvaro Siza Vieira"
+   ],
+   "time": "1986-1993",
+   "year": 1993,
+   "city": "Setubal",
+   "lat": 38.51993,
+   "lng": -8.838199,
+   "photos": [],
+   "address": "Campus do IPS 761",
+   "country": "Portugal",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "technopark",
+   "name": "Technopark",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Itten + Brechbühl",
+    "Ruggero Tropeano"
+   ],
+   "time": "1985",
+   "year": 1985,
+   "city": "Zurich",
+   "lat": 47.389746,
+   "lng": 8.516327,
+   "photos": [
+    {
+     "full": "photos/attMNgajeYM1xxmAV-full.jpg",
+     "thumb": "photos/attMNgajeYM1xxmAV-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Technoparkstrasse 1",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "telcel-theatre",
+   "name": "Telcel Theatre",
+   "types": [
+    "outdoor",
+    "culture"
+   ],
+   "architects": [
+    "Ensamble Studio"
+   ],
+   "time": "2007",
+   "year": 2007,
+   "city": "Mexico City",
+   "lat": 19.440874,
+   "lng": -99.203882,
+   "photos": [
+    {
+     "full": "photos/attvKF0cyCfJp6NVL-full.jpg",
+     "thumb": "photos/attvKF0cyCfJp6NVL-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Ferrocarril a Cuernavaca 245",
+   "country": "Mexico",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "terrace-house",
+   "name": "Terrace House",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Claude Paillard"
+   ],
+   "time": "1959",
+   "year": 1959,
+   "city": "Zurich",
+   "lat": 47.358521,
+   "lng": 8.577513,
+   "photos": [
+    {
+     "full": "photos/attyCAmT8NG9nu7by-full.jpg",
+     "thumb": "photos/attyCAmT8NG9nu7by-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Eierbrechtstrasse 16",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "teshima-art-museum",
+   "name": "Teshima Art Museum",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Ryue Nishizawa",
+    "Rei Naito"
+   ],
+   "time": "2010",
+   "year": 2010,
+   "city": "Teshima",
+   "lat": 34.489669,
+   "lng": 134.091073,
+   "photos": [
+    {
+     "full": "photos/attMLVYiYbEcXBXBl-full.jpg",
+     "thumb": "photos/attMLVYiYbEcXBXBl-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "607 Teshimakarato",
+   "country": "Japan",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "textile-headquarters-tower",
+   "name": "Textile Headquarters Tower",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Jan Krug"
+   ],
+   "time": "1951–1955",
+   "year": 1955,
+   "city": "Łódź",
+   "lat": 51.770175,
+   "lng": 19.459607,
+   "photos": [],
+   "address": "Henryka Sienkiewicza 3",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "the-grand-theatre",
+   "name": "The Grand Theatre",
+   "types": [
+    "culture",
+    "theatre"
+   ],
+   "architects": [
+    "Witold Korski",
+    "Józef Korski",
+    "Roman Szymborski"
+   ],
+   "time": "1966",
+   "year": 1966,
+   "city": "Łódź",
+   "lat": 51.773319,
+   "lng": 19.469721,
+   "photos": [
+    {
+     "full": "photos/attkrbUSgueKYwb4r-full.jpg",
+     "thumb": "photos/attkrbUSgueKYwb4r-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Plac Generała Jana Henryka Dąbrowskiego",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "the-hansens-house-in-szumin",
+   "name": "The Hansens' House in Szumin",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Oskar Hansen",
+    "Zofia Hansen"
+   ],
+   "time": "",
+   "year": null,
+   "city": "Szumin",
+   "lat": 52.604542,
+   "lng": 21.634595,
+   "photos": [],
+   "address": "Mlekicie 4",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "the-locarno-post-office",
+   "name": "The Locarno Post Office",
+   "types": [
+    "office"
+   ],
+   "architects": [
+    "Livio Vacchini"
+   ],
+   "time": "1992-1995",
+   "year": 1995,
+   "city": "Locarno",
+   "lat": 46.169365,
+   "lng": 8.796628,
+   "photos": [
+    {
+     "full": "photos/attGekfNLhMi0n6at-full.jpg",
+     "thumb": "photos/attGekfNLhMi0n6at-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Piazza Grande 3",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "the-main-library-of-the-medical-university",
+   "name": "The Main Library of the Medical University",
+   "types": [
+    "library",
+    "education"
+   ],
+   "architects": [
+    "Witold Millo"
+   ],
+   "time": "1977",
+   "year": 1977,
+   "city": "Łódź",
+   "lat": 51.775444,
+   "lng": 19.491971,
+   "photos": [],
+   "address": "Jana Muszyńskiego 2",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "the-national-library-of-poland",
+   "name": "The National Library of Poland",
+   "types": [
+    "public",
+    "library"
+   ],
+   "architects": [
+    "Stanisław Fijałkowski"
+   ],
+   "time": "1962-1990",
+   "year": 1990,
+   "city": "Warsaw",
+   "lat": 52.21388,
+   "lng": 21.003253,
+   "photos": [
+    {
+     "full": "photos/att5oLIWcTiYyTdKo-full.jpg",
+     "thumb": "photos/att5oLIWcTiYyTdKo-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Aleje Niepodległości 213",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "the-new-crematorium",
+   "name": "The new crematorium",
+   "types": [
+    "sacral"
+   ],
+   "architects": [
+    "Johan Celsing Arkitektkontor"
+   ],
+   "time": "2013",
+   "year": 2013,
+   "city": "Enskede, Stockholm",
+   "lat": 59.279036,
+   "lng": 18.098031,
+   "photos": [],
+   "address": "Sockenvägen 492",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "the-new-stage-of-the-national-theater",
+   "name": "The New Stage of the National Theater",
+   "types": [
+    "culture"
+   ],
+   "architects": [
+    "Karel Prager"
+   ],
+   "time": "1977-1983",
+   "year": 1983,
+   "city": "Prague",
+   "lat": 50.081277,
+   "lng": 14.414308,
+   "photos": [
+    {
+     "full": "photos/att5vkerIu3XwAYWw-full.jpg",
+     "thumb": "photos/att5vkerIu3XwAYWw-thumb.jpg",
+     "caption": "archivia"
+    },
+    {
+     "full": "photos/attDOh3NJ0IlaC7hi-full.jpg",
+     "thumb": "photos/attDOh3NJ0IlaC7hi-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Národní 1393",
+   "country": "Czech Republic",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "the-pilgrim-s-shelter-and-the-chaplain-s-house",
+   "name": "The pilgrim’s shelter and the Chaplain’s house",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Le Corbusier"
+   ],
+   "time": "1952",
+   "year": 1952,
+   "city": "Ronchamp",
+   "lat": 47.704013,
+   "lng": 6.620903,
+   "photos": [
+    {
+     "full": "photos/attcgzSc4KnLDZxvZ-full.jpg",
+     "thumb": "photos/attcgzSc4KnLDZxvZ-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Rue de la Chapelle 13",
+   "country": "France",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "therme-vals",
+   "name": "Therme Vals",
+   "types": [
+    "leisure"
+   ],
+   "architects": [
+    "Peter Zumthor"
+   ],
+   "time": "1996",
+   "year": 1996,
+   "city": "Vals",
+   "lat": 46.621915,
+   "lng": 9.181173,
+   "photos": [
+    {
+     "full": "photos/att2bgvcvzXbHKrIi-full.jpg",
+     "thumb": "photos/att2bgvcvzXbHKrIi-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Poststrasse 560E",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "tokyo-big-sight",
+   "name": "Tokyo Big Sight",
+   "types": [],
+   "architects": [
+    "AXS Satow"
+   ],
+   "time": "1996",
+   "year": 1996,
+   "city": "Tokyo",
+   "lat": 35.632053,
+   "lng": 139.797805,
+   "photos": [
+    {
+     "full": "photos/attxaZeW6JE5gfm6c-full.jpg",
+     "thumb": "photos/attxaZeW6JE5gfm6c-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "3 Chome-11-1 Ariake",
+   "country": "Japan",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "toni-areal",
+   "name": "Toni Areal",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "EM2N"
+   ],
+   "time": "2014",
+   "year": 2014,
+   "city": "Zurich",
+   "lat": 47.391689,
+   "lng": 8.51181,
+   "photos": [
+    {
+     "full": "photos/att4QxXojt3cpmza1-full.jpg",
+     "thumb": "photos/att4QxXojt3cpmza1-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Förrlibuckstrasse 109",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "torre-de-rectoria",
+   "name": "Torre de Rectoría",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Mario Pani",
+    "Enrique del Moral y Salvador Ortega"
+   ],
+   "time": "1950 - 1952",
+   "year": 1952,
+   "city": "Mexico City",
+   "lat": 19.332078,
+   "lng": -99.188229,
+   "photos": [
+    {
+     "full": "photos/attWFOPu8EevB3zuu-full.jpg",
+     "thumb": "photos/attWFOPu8EevB3zuu-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Escolar, C.U., Coyoacán",
+   "country": "Mexico",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "torres-blancas",
+   "name": "Torres Blancas",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Francisco Javier Sáenz de Oiza"
+   ],
+   "time": "1961",
+   "year": 1961,
+   "city": "Madrid",
+   "lat": 40.4395684,
+   "lng": -3.672138,
+   "photos": [
+    {
+     "full": "photos/att6uq4dSgWDp9WaF-full.jpg",
+     "thumb": "photos/att6uq4dSgWDp9WaF-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Av. de América, 37",
+   "country": "Spain",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "tram-stop",
+   "name": "Tram Stop",
+   "types": [
+    "public"
+   ],
+   "architects": [
+    "Hermann Herter"
+   ],
+   "time": "1937-1938",
+   "year": 1938,
+   "city": "Zurich",
+   "lat": 47.366908,
+   "lng": 8.545202,
+   "photos": [
+    {
+     "full": "photos/attIyAT64vGYtSJDw-full.jpg",
+     "thumb": "photos/attIyAT64vGYtSJDw-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Bellevueplatz 1, 2",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "trigondorf",
+   "name": "Trigondorf",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Justus Dahinden"
+   ],
+   "time": "1968-1969",
+   "year": 1969,
+   "city": "Zurich",
+   "lat": 47.371398,
+   "lng": 8.565999,
+   "photos": [
+    {
+     "full": "photos/attGWRcG3ttnfT7vg-full.jpg",
+     "thumb": "photos/attGWRcG3ttnfT7vg-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Heuelstrasse 7-21",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "trutg-dil-flem",
+   "name": "Trutg dil Flem",
+   "types": [
+    "outdoor"
+   ],
+   "architects": [
+    "Jürg Conzett"
+   ],
+   "time": "2013",
+   "year": 2013,
+   "city": "Flims",
+   "lat": 46.847255,
+   "lng": 9.266175,
+   "photos": [
+    {
+     "full": "photos/attqy8LpQfvjoSeF6-full.jpg",
+     "thumb": "photos/attqy8LpQfvjoSeF6-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Flims",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "tsitsernakaberd-armenian-genocide-memorial-complex",
+   "name": "Tsitsernakaberd Armenian Genocide Memorial Complex",
+   "types": [
+    "museum"
+   ],
+   "architects": [
+    "S. Kalashyan",
+    "A. Tarkhanyan"
+   ],
+   "time": "1995",
+   "year": 1995,
+   "city": "Yerevan",
+   "lat": 40.185807,
+   "lng": 44.49045,
+   "photos": [],
+   "address": "8 Tsitsernakaberd Hwy",
+   "country": "Armenia",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "ufficio-primo",
+   "name": "Ufficio Primo",
+   "types": [
+    "administration"
+   ],
+   "architects": [
+    "Marek Leykam"
+   ],
+   "time": "1962",
+   "year": 1962,
+   "city": "Warsaw",
+   "lat": 52.226528,
+   "lng": 21.008995,
+   "photos": [],
+   "address": "Wspólna 62",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "unam-central-library",
+   "name": "UNAM Central Library",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Juan O'Gorman"
+   ],
+   "time": "1956",
+   "year": 1956,
+   "city": "Mexico City",
+   "lat": 19.333541,
+   "lng": -99.187365,
+   "photos": [
+    {
+     "full": "photos/attceHrQt4ELzg3JI-full.jpg",
+     "thumb": "photos/attceHrQt4ELzg3JI-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Escolar S/N, C.U., \tCoyoacán",
+   "country": "Mexico",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "university-of-warsaw-library",
+   "name": "University of Warsaw Library",
+   "types": [
+    "library",
+    "culture"
+   ],
+   "architects": [
+    "Zbigniew Badowski",
+    "Marek Budzyński"
+   ],
+   "time": "1999",
+   "year": 1999,
+   "city": "Warsaw",
+   "lat": 52.242643,
+   "lng": 21.025068,
+   "photos": [
+    {
+     "full": "photos/att82qqU6Eh9VhPpH-full.jpg",
+     "thumb": "photos/att82qqU6Eh9VhPpH-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Dobra 56/66",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "university-of-zurich-irchel",
+   "name": "University of Zurich Irchel",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Max Ziegler"
+   ],
+   "time": "1960",
+   "year": 1960,
+   "city": "Zurich",
+   "lat": 47.396677,
+   "lng": 8.548635,
+   "photos": [
+    {
+     "full": "photos/atttvfj2bLrkzk4y6-full.jpg",
+     "thumb": "photos/atttvfj2bLrkzk4y6-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Winterthurerstrasse 190",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "villa-aurorastrasse-56",
+   "name": "Villa Aurorastrasse 56",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Carlo Scarpa",
+    "Theo Senn"
+   ],
+   "time": "1964-1966",
+   "year": 1966,
+   "city": "Zurich",
+   "lat": 47.370122,
+   "lng": 8.567752,
+   "photos": [
+    {
+     "full": "photos/attU7gSAVSNpAlNyJ-full.jpg",
+     "thumb": "photos/attU7gSAVSNpAlNyJ-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Aurorastrasse 56",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "villa-bergstrasse",
+   "name": "Villa Bergstrasse",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Rudolf Steiger",
+    "Flora Steiger-Crawford"
+   ],
+   "time": "1958-1959",
+   "year": 1959,
+   "city": "Zurich",
+   "lat": 47.373534,
+   "lng": 8.564408,
+   "photos": [
+    {
+     "full": "photos/attQOGU16y2qqEBQn-full.jpg",
+     "thumb": "photos/attQOGU16y2qqEBQn-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Bergstrasse 67",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "villa-bernardi",
+   "name": "Villa Bernardi",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Buol Zund"
+   ],
+   "time": "2018",
+   "year": 2018,
+   "city": "Basel",
+   "lat": 47.53751,
+   "lng": 7.589272,
+   "photos": [
+    {
+     "full": "photos/attrrLUHQkYFecE3a-full.jpg",
+     "thumb": "photos/attrrLUHQkYFecE3a-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Lerchenstrasse 91",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "villa-doldertal",
+   "name": "Villa Doldertal",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Alfred Roth",
+    "Emil Roth",
+    "Marcel Breuer"
+   ],
+   "time": "1932-1936",
+   "year": 1936,
+   "city": "Zurich",
+   "lat": 47.373061,
+   "lng": 8.56475,
+   "photos": [
+    {
+     "full": "photos/attCT3mL3gDXOwlss-full.jpg",
+     "thumb": "photos/attCT3mL3gDXOwlss-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Doldertal 17, 19",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "villa-erskine",
+   "name": "Villa Erskine",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Ralph Erskine"
+   ],
+   "time": "1956-63",
+   "year": 1963,
+   "city": "Drottningholm, Stockholm",
+   "lat": 59.327615,
+   "lng": 17.890044,
+   "photos": [
+    {
+     "full": "photos/attjF8jqfGffZJr1E-full.jpg",
+     "thumb": "photos/attjF8jqfGffZJr1E-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Gustav III:s väg 2",
+   "country": "Sweden",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "villa-ilgenstrasse",
+   "name": "Villa Ilgenstrasse",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Ernst Gisel"
+   ],
+   "time": "1996-1997",
+   "year": 1997,
+   "city": "Zurich",
+   "lat": 47.369236,
+   "lng": 8.559299,
+   "photos": [
+    {
+     "full": "photos/attfRXCfKvbaufoRy-full.jpg",
+     "thumb": "photos/attfRXCfKvbaufoRy-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Ilgenstrasse 16, 18",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "villa-pniewski",
+   "name": "Villa Pniewski",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Bohdan Pniewski"
+   ],
+   "time": "1934-1935",
+   "year": 1935,
+   "city": "Warsaw",
+   "lat": 52.228997,
+   "lng": 21.027832,
+   "photos": [],
+   "address": "Aleja na Skarpie 27",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "warsaw-ballet-school",
+   "name": "Warsaw Ballet School",
+   "types": [
+    "education"
+   ],
+   "architects": [
+    "Bohdan Pniewski"
+   ],
+   "time": "1952",
+   "year": 1952,
+   "city": "Warsaw",
+   "lat": 52.24355720946543,
+   "lng": 21.012066,
+   "photos": [],
+   "address": "Moliera 2/4",
+   "country": "Poland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "wehrenbachhalde-housing",
+   "name": "Wehrenbachhalde Housing",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Burkhalter Sumi Architekten"
+   ],
+   "time": "2001",
+   "year": 2001,
+   "city": "Zurich",
+   "lat": 47.357278,
+   "lng": 8.577426,
+   "photos": [
+    {
+     "full": "photos/attvMpFWn3eGzp3no-full.jpg",
+     "thumb": "photos/attvMpFWn3eGzp3no-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Wehrenbachhalde 6-10",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "wehrenbachhalde-housing-2",
+   "name": "Wehrenbachhalde Housing",
+   "types": [
+    "residential"
+   ],
+   "architects": [
+    "Burkhalter Sumi Architekten"
+   ],
+   "time": "2001",
+   "year": 2001,
+   "city": "Zurich",
+   "lat": 47.357278,
+   "lng": 8.577426,
+   "photos": [
+    {
+     "full": "photos/att6BoxhqZpovN0fc-full.jpg",
+     "thumb": "photos/att6BoxhqZpovN0fc-thumb.jpg",
+     "caption": ""
+    }
+   ],
+   "address": "Wehrenbachhalde 6-10",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  },
+  {
+   "id": "youth-hostel",
+   "name": "Youth Hostel",
+   "types": [
+    "hotel"
+   ],
+   "architects": [
+    "Ernst Gisel"
+   ],
+   "time": "1960 - 1966",
+   "year": 1966,
+   "city": "Zurich",
+   "lat": 47.347802,
+   "lng": 8.527549,
+   "photos": [
+    {
+     "full": "photos/atty9Ky1ipYTMEB8U-full.jpg",
+     "thumb": "photos/atty9Ky1ipYTMEB8U-thumb.jpg",
+     "caption": "archivia"
+    }
+   ],
+   "address": "Mutschellenstrasse 114",
+   "country": "Switzerland",
+   "history": "",
+   "trivia": "",
+   "name_en": "",
+   "history_en": "",
+   "trivia_en": "",
+   "name_de": "",
+   "history_de": "",
+   "trivia_de": ""
+  }
+ ]
+}
