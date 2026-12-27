@@ -1,0 +1,57 @@
+name: Publikuj stronę
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: # przycisk „Run workflow”: publikacja od razu
+  schedule:
+    - cron: "17 */3 * * *" # co 3 godziny (ok. 250 z 1000 darmowych zapytań Airtable miesięcznie)
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/cache@v5
+        with:
+          path: .cache/photos
+          key: photos-${{ github.run_id }}
+          restore-keys: photos-
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+        env:
+          AIRTABLE_TOKEN: ${{ secrets.AIRTABLE_TOKEN }}
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: dist
+      - id: deploy
+        uses: actions/deploy-pages@v5
+      # Kopia zapasowa danych. Wpis raz w miesiącu sprawia też, że GitHub nie wyłączy
+      # harmonogramu po 60 dniach bez zmian w repozytorium.
+      - name: Zapisz kopię danych
+        run: |
+          date -u +%Y-%m > data/ostatnia-synchronizacja.txt
+          git add data
+          if ! git diff --cached --quiet; then
+            git config user.name "archivia"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git commit -m "Kopia danych z Airtable"
+            git push
+          fi

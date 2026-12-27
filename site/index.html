@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>archivia · mapowe archiwum architektury</title>
+<meta name="description" content="Mapa architektury: zdjęcia, historia i ciekawostki o budynkach.">
+<meta property="og:title" content="archivia">
+<meta property="og:description" content="Mapowe archiwum architektury: zdjęcia, historia i ciekawostki o budynkach.">
+<meta property="og:type" content="website">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="logo" aria-label="archivia"><i></i>archivia</div>
+    <div class="top-actions">
+      <div class="lang" role="group" aria-label="Język">
+        <button data-lang="pl" aria-pressed="true">PL</button>
+        <button data-lang="en" aria-pressed="false">EN</button>
+        <button data-lang="de" aria-pressed="false">DE</button>
+      </div>
+      <button class="icon-btn" id="themeBtn" aria-label="Motyw">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <section class="bar">
+    <div class="lede">
+      <h1 data-t="title">Mapowe archiwum architektury</h1>
+      <p id="count">…</p>
+    </div>
+    <div class="bar-right">
+      <div class="seg" role="group">
+        <button id="vMap" aria-pressed="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2zM9 4v14M15 6v14"/></svg><span data-t="map">Mapa</span></button>
+        <button id="vGrid" aria-pressed="false"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="4" y="4" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1"/></svg><span data-t="grid">Siatka</span></button>
+      </div>
+    </div>
+  </section>
+
+  <div class="filters">
+    <div class="field"><input id="fQ" type="search" data-tp="search" placeholder="Szukaj: nazwa, adres, architekt"></div>
+    <div class="field"><select id="fType"></select></div>
+    <div class="field"><select id="fCity"></select></div>
+    <div class="field"><select id="fArch"></select></div>
+    <div class="field"><select id="fDec"></select></div>
+  </div>
+
+  <div class="notice" id="notice" hidden></div>
+
+  <div id="mapView" class="stage">
+    <div id="map" aria-label="Mapa"></div>
+    <a class="legend" href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener" data-t="legend">© OpenMapTiles © OpenStreetMap</a>
+    <aside class="sheet" id="sheet" aria-live="polite"></aside>
+  </div>
+
+  <div id="gridView" hidden><div class="grid" id="grid"></div></div>
+
+  <footer class="foot">
+    <span data-t="foot">archivia · mapowe archiwum architektury</span>
+  </footer>
+</div>
+
+<script src="vendor/leaflet.js"></script>
+<script src="vendor/maplibre-gl.js"></script>
+<script src="vendor/leaflet-maplibre-gl.js"></script>
+<script src="vendor/leaflet.markercluster.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

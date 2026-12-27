@@ -1,0 +1,10 @@
+{
+  "name": "archivia",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node --test"
+  },
+  "dependencies": { "sharp": "^0.35.6" }
+}
