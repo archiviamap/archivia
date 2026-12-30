@@ -1,5 +1,6 @@
 // Buduje stronę do katalogu dist/: pobiera wpisy i zdjęcia z Airtable.
 // Linki do zdjęć z Airtable wygasają po kilku godzinach, dlatego zdjęcia są zapisywane razem ze stroną.
+import { createHash } from "node:crypto";
 import { cp, mkdir, readFile, readdir, rm, writeFile, access } from "node:fs/promises";
 import sharp from "sharp";
 import { airtable } from "../config.js";
@@ -114,6 +115,15 @@ await Promise.all(Array.from({ length: 6 }, async () => {
 // Pojedyncze błędne zdjęcie można pominąć, ale strona bez zdjęć nie powinna zastąpić działającej.
 if (failed && !used.size) throw new Error("Nie udało się pobrać żadnego zdjęcia.");
 for (const f of await readdir(CACHE)) if (!used.has(f)) await rm(`${CACHE}/${f}`);
+
+// Adres stylów i skryptów zawiera skrót ich treści, więc po zmianie przeglądarka
+// pobiera nowy plik zamiast brać stary z pamięci podręcznej.
+let html = await readFile("dist/index.html", "utf8");
+for (const [attr, name] of html.matchAll(/(?:href|src)="([\w./-]+\.(?:css|js))"/g)) {
+  const hash = createHash("sha256").update(await readFile(`dist/${name}`)).digest("hex").slice(0, 10);
+  html = html.replace(attr, attr.replace(name, `${name}?v=${hash}`));
+}
+await writeFile("dist/index.html", html);
 
 const json = JSON.stringify({ buildings }, null, 1);
 await writeFile("dist/data.json", json);
