@@ -182,8 +182,8 @@ function renderSheet(){
         anyFb?h("div",{class:"fallback-note",text:T().fallback}):null,
         hi.v?h("div",{class:"section"},[h("h3",{text:T().history}),...String(hi.v).split(/\n\s*\n/).map(p=>h("p",{text:p}))]):null,
         triv.length?h("div",{class:"section"},[h("h3",{text:T().trivia}),h("ul",{class:"trivia"},triv.map(t=>h("li",{},h("span",{text:t}))))]):null
-      ])]),
-    h("div",{class:"sheet-foot"},[h("a",{href:osm,target:"_blank",rel:"noopener",text:T().osm})])
+      ]),
+      h("div",{class:"sheet-foot"},[h("a",{href:osm,target:"_blank",rel:"noopener",text:T().osm})])])
   );
 }
 
