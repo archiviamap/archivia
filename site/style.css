@@ -115,7 +115,7 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:16p
 .sheet-scroll{overflow:auto;flex:1;min-height:0}
 .sheet-head{display:flex;justify-content:space-between;align-items:center;padding:10px 10px 0 18px}
 .eyebrow{font-family:var(--f-mono);font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--ink-3)}
-.hero{margin:10px 18px 0;aspect-ratio:4/3;background:var(--map);border-radius:8px;overflow:hidden;display:grid;place-items:center;max-width:100%}
+.hero{margin:10px 18px 0;aspect-ratio:1;background:var(--map);border-radius:8px;overflow:hidden;display:grid;place-items:center;max-width:100%}
 .hero img{width:100%;height:100%;object-fit:cover;display:block}
 .hero .ph{font-family:var(--f-mono);font-size:11px;color:var(--ink-3);letter-spacing:.08em;text-align:center;padding:16px}
 .thumbs{display:flex;gap:6px;margin:8px 18px 0;overflow-x:auto}
@@ -142,7 +142,7 @@ header.top{display:flex;align-items:center;justify-content:space-between;gap:16p
 /* grid view */
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:18px}
 .card{border:0;background:none;text-align:left;padding:0;display:grid;gap:10px;min-width:0}
-.card .img{aspect-ratio:4/3;background:var(--map);border-radius:10px;overflow:hidden;display:grid;place-items:center;max-width:100%}
+.card .img{aspect-ratio:1;background:var(--map);border-radius:10px;overflow:hidden;display:grid;place-items:center;max-width:100%}
 .card .img img{width:100%;height:100%;object-fit:cover;transition:transform .4s}
 .card:hover .img img{transform:scale(1.03)}
 .card .img .ph{width:10px;height:10px;border-radius:50%;background:var(--ink-3)}
@@ -158,7 +158,7 @@ footer.foot button{background:none;border:0;padding:0;color:var(--ink-2);text-de
   .filters{grid-template-columns:1fr 1fr}
   .filters .field:first-child{grid-column:1/-1}
   .stage{height:68vh}
-  .sheet{top:auto;height:78%;width:100%;border-left:0;border-top:1px solid var(--line);border-radius:14px 14px 0 0;transform:translateY(102%)}
+  .sheet{top:auto;height:90%;width:100%;border-left:0;border-top:1px solid var(--line);border-radius:14px 14px 0 0;transform:translateY(102%)}
   .row{grid-template-columns:1fr}
   .logo{font-size:24px}
 }
